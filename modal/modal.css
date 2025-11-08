@@ -1,0 +1,163 @@
+/* Disclaimer */
+
+#disclaimerModal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+}
+
+.acknowledge-check {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.acknowledge-label {
+  width: 250px;
+}
+
+#acknowledge {
+  width: 13px;
+}
+
+.accept-disclaimer-btn {
+  margin-top: 15px;
+  width: 150px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+
+.accept-disclaimer-btn:hover {
+  cursor: pointer;
+}
+
+.accept-disclaimer-btn:active {
+  opacity: 0.8;
+}
+
+/* SETTING */
+#settingsModal {
+  justify-content: center;
+  align-items: center;
+}
+
+select[class="setting-select"] {
+  box-sizing: border-box;
+  width: 400px;
+  height: 28px;
+}
+
+#setting-modal {
+  gap: 10px;
+}
+
+#setting-header {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* SAVING */
+.saving-modal-container {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.saving-modal {
+  background-color: white;
+  opacity: 1;
+  padding: 30px 75px;
+  width: 233px;
+  height: 200px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+
+  font-size: 22px;
+}
+
+.slot-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.slot-save,
+.slot-recall {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  outline: auto;
+  width: 232px;
+  height: 33px;
+}
+
+.slot-save:hover,
+.slot-recall:hover {
+  cursor: pointer;
+}
+
+/* RECALL */
+
+.recall-modal-container,
+#recall-output-container {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.recall-modal {
+  background-color: white;
+  opacity: 1;
+  padding: 30px 75px;
+  width: 233px;
+  height: 200px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+
+  font-size: 22px;
+}
+
+.slot-container-div {
+  display: flex;
+  position: relative;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 7.5px;
+  right: 5px;
+
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.remove-btn:hover {
+  cursor: pointer;
+}
