@@ -58,8 +58,6 @@ function acceptDisclaimer() {
   }
 }
 
-acceptDisclaimer();
-
 function showTerms() {
   document.getElementById("termsModal").style.display = "block";
 }
